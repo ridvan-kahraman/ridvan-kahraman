@@ -30,6 +30,7 @@ Open to conversations on mobile machine control and CAN-based systems. Feel free
 
 ### Protocols
 
+[![CAN](assets/badges/CAN.svg)](#protocols)
 [![CANopen](assets/badges/CANopen.svg)](#protocols)
 [![J1939](assets/badges/J1939.svg)](#protocols)
 [![Industrial Ethernet](assets/badges/Industrial%20Ethernet.svg)](#protocols)  
