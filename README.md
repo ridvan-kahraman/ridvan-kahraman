@@ -102,7 +102,7 @@ Deployed from the Turkish Air Force to NATO Resolute Support Mission in Kabul fo
 Project Management · Cross-functional Coordination · Communication  
 
 
-## 🎓 Education & Certification
+## 🎓 Education
 
 ### [**Marmara University**](https://www.marmara.edu.tr)
 
@@ -117,6 +117,9 @@ CANopen · CODESYS (Structured Text) · Functional Safety · System Testing
 *Sep 2005 – Jun 2010*  
   
 Electronics · Microcontrollers · Software Development · Curriculum Development  
+
+
+## 📜 Certifications
 
 ### [**Udemy**](https://www.udemy.com)
 
