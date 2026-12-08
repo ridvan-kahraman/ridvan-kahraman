@@ -18,15 +18,15 @@ Open to conversations on mobile machine control and CAN-based systems. Feel free
 
 ## 🛠️ Tools & Technologies
 
-### Languages
-
-[![Structured Text](assets/badges/Structured%20Text.svg)](#languages)
-[![Python](assets/badges/Python.svg)](#languages)  
-
 ### Tools
 
 [![CODESYS](assets/badges/CODESYS.svg)](#tools)
 [![GitHub](assets/badges/GitHub.svg)](#tools)  
+
+### Languages
+
+[![Structured Text](assets/badges/Structured%20Text.svg)](#languages)
+[![Python](assets/badges/Python.svg)](#languages)  
 
 ### Protocols
 
