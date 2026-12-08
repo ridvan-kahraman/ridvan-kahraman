@@ -30,7 +30,9 @@ Open to conversations on mobile machine control and CAN-based systems. Feel free
 
 ### Protocols
 
-[![CANopen](assets/badges/CANopen.svg)](#protocols)  
+[![CANopen](assets/badges/CANopen.svg)](#protocols)
+[![J1939](assets/badges/J1939.svg)](#protocols)
+[![Industrial Ethernet](assets/badges/Industrial%20Ethernet.svg)](#protocols)  
 
 ### Systems
 
@@ -44,7 +46,7 @@ Open to conversations on mobile machine control and CAN-based systems. Feel free
 ### [**Beltaş Firefighting Technologies**](https://beltasyangin.com)
 
 **PLC Software Developer**  
-*Feb 2025 – Present · 1 Year 11 Months*  
+*Feb 2025 – Present*  
 
 Sole developer of the control software for a 32 m turntable ladder and the developer behind two vehicle control systems now in field use. 
 - Building the superstructure control software for the TTL32 aerial ladder — luffing, slewing, extension and working-envelope limitation — as sole developer, taking it from requirements to on-vehicle testing.
@@ -58,7 +60,7 @@ CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · Mobile Machine Co
 ### [**IGNI Code**](https://ignicode.com/)
 
 **Founder & Instructor**  
-*Sep 2022 – Present · 4 Years 4 Months*  
+*Sep 2022 – Present*  
 
 Founded IGNI Code in İzmir as a hands-on technology lab; since 2026 focused on PLC and control systems.
 - 2022–2026: Ran project-based robotics and coding programs for 60+ students; most stayed for two years or more.
@@ -70,7 +72,7 @@ CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · CANopen · J1939 
 ### [**Turkish Air Force**](https://www.hvkk.tsk.tr)
 
 **Head of Electronic Systems Training Department**  
-*Sep 2017 – Aug 2022 · 5 Years*  
+*Sep 2017 – Aug 2022*  
 
 Led one of the training departments, responsible for how ~50 officers and NCOs a year learned to operate and maintain electronic systems.
 - Led a team of 4 instructors and owned curriculum, lab equipment and assessment for electronic systems training.
@@ -79,7 +81,7 @@ Led one of the training departments, responsible for how ~50 officers and NCOs a
 Cross-functional Coordination · Electronic Engineering · Curriculum Development · Leadership  
 
 **Lecturer**  
-*Sep 2011 – Aug 2017 · 6 Years*  
+*Sep 2011 – Aug 2017*  
 
 Taught future Air Force engineers the fundamentals they would later fly on: circuit theory, electronics and microcontrollers.
 - Taught circuit theory, electronics and microcontroller courses to 150 cadets per year for six years.
@@ -90,7 +92,7 @@ Higher Education · Electronic Engineering · Microcontrollers · Communication
 ### [**NATO**](https://www.nato.int)
 
 **Project Officer (NATO Deployment)**  
-*Jul 2020 – Jan 2021 · 7 Months*  
+*Jul 2020 – Jan 2021*  
 
 Deployed from the Turkish Air Force to NATO Resolute Support Mission in Kabul for a 7-month assignment and coordinated logistics and infrastructure projects with a multinational team.
 - Coordinated ~20 logistics and infrastructure projects across a multinational team.
@@ -111,7 +113,7 @@ CANopen · CODESYS (Structured Text) · Functional Safety · System Testing
 ### [**Marmara University**](https://www.marmara.edu.tr)
 
 **Bachelor of Science (B.Sc.), Electronics and Computer Education**  
-*Sep 2005 – Jun 2010 · 4 Years 10 Months*  
+*Sep 2005 – Jun 2010*  
   
 Electronics · Microcontrollers · Software Development · Curriculum Development  
 
