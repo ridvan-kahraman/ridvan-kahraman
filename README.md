@@ -60,7 +60,7 @@ CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · Mobile Machine Co
 
 ### [**IGNI Code**](https://ignicode.com/)
 
-**Founder & Instructor**  
+**Founder**  
 *Sep 2022 – Present*  
 
 Founded IGNI Code in İzmir as a hands-on technology lab; since 2026 it develops CODESYS-based control software for mobile machines and teaches PLC and control systems.
@@ -125,9 +125,13 @@ Electronics · Microcontrollers · Software Development · Curriculum Developmen
 
 **PLC Programming - Structured Programming and Design Patterns**  
 *Issued Apr 2025*  
+  
+CODESYS (Structured Text) · IEC 61131-3 · Software Development · PLC Programming  
 
 **PLC Programming - Learn the Basics with CoDeSys**  
 *Issued Mar 2025*  
+  
+CODESYS (Structured Text) · Software Development · PLC Programming  
 
 ### [**Clarusway**](https://clarusway.com/)
 
