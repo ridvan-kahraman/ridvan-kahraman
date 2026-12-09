@@ -64,9 +64,10 @@ CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · Mobile Machine Co
 *Sep 2022 – Present*  
 
 Founded IGNI Code in İzmir as a hands-on technology lab; since 2026 it develops CODESYS-based control software for mobile machines and teaches PLC and control systems.
-- 2022–2026: Ran project-based robotics and coding programs for 60+ students; most stayed for two years or more.
-- 2026: Built a CODESYS mobile-controller rig with real I/O, CAN and an Ethernet-connected HMI, and am designing a hands-on PLC curriculum around one rule: find the real cause, then fix it.
-- Developing personal portfolio projects (CAN diagnostics and data logger, J1939 pressure governor) as future training modules, independent of employer work.  
+- 2026: Developing CODESYS control software for mobile machines (CAN/J1939, HMI, sensor fault handling).
+- Building personal portfolio projects (CAN diagnostics and data logger, J1939 pressure governor) as future training modules, independent of employer work.
+- 2026: Built a CODESYS mobile-controller rig (real I/O, CAN, Ethernet-connected HMI); designing a hands-on PLC curriculum around one rule: find the real cause, then fix it.
+- 2022–2026: Ran project-based robotics and coding programs for 60+ students; most stayed for two years or more.  
   
 CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · CANopen · J1939 · Industrial Ethernet · Robotics · Microcontrollers  
 
