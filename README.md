@@ -5,13 +5,13 @@
 
 I write the software that makes a 32-meter turntable ladder move — and stop — the way a fire crew expects.  
 
-At Beltaş Firefighting Technologies I am the sole developer of the superstructure control software for the TTL32 aerial ladder: luffing, slewing and extension control, working-envelope and load limitation, on a CAN-based network of mobile controllers. Before that I built automatic outrigger and chassis levelling, and an engine-speed control that follows hydraulic demand, both running in the field today. I develop following IEC 61508-3 and ISO 13849-1 software principles: clear requirements, defensive coding, structured testing.  
+At Beltaş Firefighting Technologies I am the sole developer of the superstructure control software for the TTL32 aerial ladder: luffing, slewing and extension control, working-envelope and load limitation, on a CAN-based network of mobile controllers. Before that I built automatic outrigger and chassis leveling, and an engine-speed control that follows hydraulic demand, both running in the field today. I develop following IEC 61508-3 and ISO 13849-1 software principles: clear requirements, defensive coding, structured testing.  
 
 I came to this work from the other side of the whiteboard. For eleven years I taught electronics and microcontrollers to Air Force cadets and later led an electronic-systems training department. I also served as a project officer in a NATO multinational team. That background shows up in how I work: clear documentation, honest test reports, and the ability to explain a control system to an operator, a service technician or a customer's engineer.  
 
 Tools: CODESYS (Structured Text) · CAN, CANopen, SAE J1939 · CODESYS-Based Mobile Controllers · HMI Integration · Hydraulic Motion Control · HIL and On-Vehicle Testing · Git.  
 
-Currently completing an MSc in Electrical and Electronics Engineering (Marmara University, 2027). I also run IGNI Code, a hands-on PLC and control-systems training lab in İzmir.  
+Currently completing an MSc in Electrical and Electronics Engineering (Marmara University, 2027). I also run IGNI Code in İzmir, where we develop CODESYS-based control software for mobile machines such as fire trucks and aerial platforms, and teach PLC and control systems hands-on.  
 
 Open to conversations on mobile machine control and CAN-based systems. Feel free to send me a message.  
 
@@ -51,9 +51,9 @@ Open to conversations on mobile machine control and CAN-based systems. Feel free
 
 Sole developer of the control software for a 32 m turntable ladder and the developer behind two vehicle control systems now in field use. 
 - Building the superstructure control software for the TTL32 aerial ladder — luffing, slewing, extension and working-envelope limitation — as sole developer, taking it from requirements to on-vehicle testing.
-- Delivered automatic outrigger and chassis levelling control, now running on vehicles in the field.
+- Delivered automatic outrigger and chassis leveling control, now running on vehicles in the field.
 - Developed demand-based engine-speed control that raises and lowers throttle with hydraulic load, now in field use.
-- Designed a reusable control library and signal catalogue so the next aerial products start from a tested foundation instead of from zero.
+- Designed a reusable control library and signal catalog so the next aerial products start from a tested foundation instead of from zero.
 - Integrated HMI, CAN sensors and Ethernet/J1939 links, and led system-integration and on-vehicle tests following IEC 61508-3 / ISO 13849-1 software principles.  
   
 CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · Mobile Machine Control · CANopen · CAN Bus · J1939 · Industrial Ethernet  
@@ -63,7 +63,7 @@ CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · Mobile Machine Co
 **Founder & Instructor**  
 *Sep 2022 – Present*  
 
-Founded IGNI Code in İzmir as a hands-on technology lab; since 2026 focused on PLC and control systems.
+Founded IGNI Code in İzmir as a hands-on technology lab; since 2026 it develops CODESYS-based control software for mobile machines and teaches PLC and control systems.
 - 2022–2026: Ran project-based robotics and coding programs for 60+ students; most stayed for two years or more.
 - 2026: Built a CODESYS mobile-controller rig with real I/O, CAN and an Ethernet-connected HMI, and am designing a hands-on PLC curriculum around one rule: find the real cause, then fix it.
 - Developing personal portfolio projects (CAN diagnostics and data logger, J1939 pressure governor) as future training modules, independent of employer work.  
