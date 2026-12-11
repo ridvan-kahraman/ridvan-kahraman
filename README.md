@@ -3,17 +3,13 @@
 
 ## 🎯 About
 
-I write the software that makes a 32-meter turntable ladder move — and stop — the way a fire crew expects.  
+I write the software that makes a 32-meter turntable ladder move — and stop — the way a fire crew expects.
 
-At Beltaş Firefighting Technologies I am the sole developer of the superstructure control software for the TTL32 aerial ladder: luffing, slewing and extension control, working-envelope and load limitation, on a CAN-based network of mobile controllers. Before that I built automatic outrigger and chassis leveling, and an engine-speed control that follows hydraulic demand, both running in the field today. I develop following IEC 61508-3 and ISO 13849-1 software principles: clear requirements, defensive coding, structured testing.  
+At Beltaş Firefighting Technologies I am the sole developer of the superstructure control software for the TTL32 aerial ladder, on a CAN-based network of mobile controllers. I work to IEC 61508-3 and ISO 13849-1 software principles: clear requirements, defensive code, structured testing.
 
-I came to this work from the other side of the whiteboard. For eleven years I taught electronics and microcontrollers to Air Force cadets and later led an electronic-systems training department. I also served as a project officer in a NATO multinational team. That background shows up in how I work: clear documentation, honest test reports, and the ability to explain a control system to an operator, a service technician or a customer's engineer.  
+I came to this work from the other side of the whiteboard: eleven years teaching electronics and microcontrollers in the Air Force. That shows up as clear documentation, honest test reports, and control systems explained so an operator or a service technician can follow them.
 
-Tools: CODESYS (Structured Text) · CAN, CANopen, SAE J1939 · CODESYS-Based Mobile Controllers · HMI Integration · Hydraulic Motion Control · HIL and On-Vehicle Testing · Git.  
-
-Currently completing an MSc in Electrical and Electronics Engineering (Marmara University, 2027). I also run IGNI Code in İzmir, where we develop CODESYS-based control software for mobile machines such as fire trucks and aerial platforms, and teach PLC and control systems hands-on.  
-
-Open to conversations on mobile machine control and CAN-based systems. Feel free to send me a message.  
+Currently completing an MSc at Marmara University and running IGNI Code in İzmir. Open to conversations on mobile machine control and CAN-based systems.
 
 
 ## 🛠️ Tools & Technologies
