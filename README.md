@@ -26,7 +26,7 @@ All projects are public, carry the MIT license and run in the CODESYS simulation
 | **[ST Design Patterns](https://github.com/ridvan-kahraman/st-design-patterns)** | Structured Text from a single device block up to object-oriented design patterns, built around one small tank filling plant. |
 | **[CODESYS ST Course](https://github.com/ridvan-kahraman/codesys-st-course)** | 20 short examples and 10 projects, from a single conveyor to a complete machine. |
 
-More work under <a href="https://github.com/ignicodehq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/square-logo-light-800x800.png"><img src="assets/logos/square-logo-dark-800x800.png" width="18" height="18" alt="IGNI Code"></picture></a> [IGNI Code](https://github.com/ignicodehq) (CODESYS Control Software, Private) and <a href="https://github.com/cinderbox-apps"><img src="assets/logos/cinderbox-logo.svg" width="18" height="18" alt="Cinderbox"></a> [Cinderbox](https://github.com/cinderbox-apps) (Android Apps).
+More work under [IGNI Code](https://github.com/ignicodehq) (CODESYS Control Software, Private) and [Cinderbox](https://github.com/cinderbox-apps) (Android Apps).
 
 
 ## 🛠️ Tools & Technologies
