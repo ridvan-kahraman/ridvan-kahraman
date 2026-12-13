@@ -14,12 +14,14 @@ Currently completing an MSc at Marmara University and running IGNI Code in İzmi
 
 ## 📂 Projects
 
-- **[J1939 Chassis Interface](https://github.com/ridvan-kahraman/j1939-chassis-interface)**: Reads a truck chassis over SAE J1939 (standard PGNs, DM1 diagnostics) and decides whether a superstructure may work. Config-driven, with a chassis simulation and tests.
-- **[Parts Wash Dry Line](https://github.com/ridvan-kahraman/parts-wash-dry-line)**: Control project for an automatic parts washing line with station state machines, alarms and an HMI.
-- **[ST Design Patterns](https://github.com/ridvan-kahraman/st-design-patterns)**: Structured Text from a single device block up to object-oriented design patterns, built around one small tank filling plant.
-- **[CODESYS ST Course](https://github.com/ridvan-kahraman/codesys-st-course)**: 20 short examples and 10 projects, from a single conveyor to a complete machine.
+All projects are public, carry the MIT license and run in the CODESYS simulation, no hardware needed.
 
-All projects run in the CODESYS simulation, no hardware needed.
+| Project | What It Is |
+|---|---|
+| **[J1939 Chassis Interface](https://github.com/ridvan-kahraman/j1939-chassis-interface)** | Reads a truck chassis over SAE J1939 (standard PGNs, DM1 diagnostics) and decides whether a superstructure may work. Config-driven, with a chassis simulation and tests. |
+| **[Parts Wash Dry Line](https://github.com/ridvan-kahraman/parts-wash-dry-line)** | Control project for an automatic parts washing line with station state machines, alarms and an HMI. |
+| **[ST Design Patterns](https://github.com/ridvan-kahraman/st-design-patterns)** | Structured Text from a single device block up to object-oriented design patterns, built around one small tank filling plant. |
+| **[CODESYS ST Course](https://github.com/ridvan-kahraman/codesys-st-course)** | 20 short examples and 10 projects, from a single conveyor to a complete machine. |
 
 More work under [IGNI Code](https://github.com/ignicodehq) (CODESYS Control Software, Private) and [Cinderbox](https://github.com/cinderbox-apps) (Android Apps).
 
