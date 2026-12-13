@@ -21,6 +21,8 @@ Currently completing an MSc at Marmara University and running IGNI Code in İzmi
 
 All projects run in the CODESYS simulation, no hardware needed.
 
+More work under [IGNI Code](https://github.com/ignicodehq) (CODESYS Control Software, Private) and [Cinderbox](https://github.com/cinderbox-apps) (Android Apps).
+
 
 ## 🛠️ Tools & Technologies
 
