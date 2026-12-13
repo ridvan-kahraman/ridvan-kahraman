@@ -16,6 +16,9 @@ Currently completing an MSc at Marmara University and running IGNI Code in İzmi
 
 All projects are public, carry the MIT license and run in the CODESYS simulation, no hardware needed.
 
+> [!NOTE]
+> GitHub has no IEC 61131-3 Structured Text highlighting, so `.st` files are mapped to Pascal, its closest relative. The "Pascal" label on each repo means Structured Text.
+
 | Project | What It Is |
 |---|---|
 | **[J1939 Chassis Interface](https://github.com/ridvan-kahraman/j1939-chassis-interface)** | Reads a truck chassis over SAE J1939 (standard PGNs, DM1 diagnostics) and decides whether a superstructure may work. Config-driven, with a chassis simulation and tests. |
