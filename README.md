@@ -17,7 +17,7 @@ Currently completing an MSc at Marmara University and running IGNI Code in İzmi
 All projects are public, carry the MIT license and run in the CODESYS simulation, no hardware needed.
 
 > [!NOTE]
-> GitHub has no IEC 61131-3 Structured Text highlighting, so `.st` files are mapped to Pascal, its closest relative. The "Pascal" label on each repo means Structured Text.
+> GitHub has no IEC 61131-3 Structured Text highlighting, so `.st` files are mapped to Pascal, its closest relative. **The "Pascal" label on each repo means Structured Text.**
 
 | Project | What It Is |
 |---|---|
