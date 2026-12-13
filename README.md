@@ -12,6 +12,16 @@ I came to this work from the other side of the whiteboard: eleven years teaching
 Currently completing an MSc at Marmara University and running IGNI Code in İzmir. Open to conversations on mobile machine control and CAN-based systems.
 
 
+## 📂 Projects
+
+- **[J1939 Chassis Interface](https://github.com/ridvan-kahraman/j1939-chassis-interface)**: Reads a truck chassis over SAE J1939 (standard PGNs, DM1 diagnostics) and decides whether a superstructure may work. Config-driven, with a chassis simulation and tests.
+- **[Parts Wash Dry Line](https://github.com/ridvan-kahraman/parts-wash-dry-line)**: Control project for an automatic parts washing line with station state machines, alarms and an HMI.
+- **[ST Design Patterns](https://github.com/ridvan-kahraman/st-design-patterns)**: Structured Text from a single device block up to object-oriented design patterns, built around one small tank filling plant.
+- **[CODESYS ST Course](https://github.com/ridvan-kahraman/codesys-st-course)**: 20 short examples and 10 projects, from a single conveyor to a complete machine.
+
+All projects run in the CODESYS simulation, no hardware needed.
+
+
 ## 🛠️ Tools & Technologies
 
 ### Tools
@@ -61,7 +71,7 @@ CODESYS (Structured Text) · PLC Programming · IEC 61131-3 · Mobile Machine Co
 
 Founded IGNI Code in İzmir as a hands-on technology lab; since 2026 it develops CODESYS-based control software for mobile machines and teaches PLC and control systems.
 - 2026: Developing CODESYS control software for mobile machines (CAN/J1939, HMI, sensor fault handling).
-- Building personal portfolio projects (CAN diagnostics and data logger, J1939 pressure governor) as future training modules, independent of employer work.
+- Building public portfolio projects (J1939 chassis interface, CAN diagnostics and data logger) as future training modules, independent of employer work.
 - 2026: Built a CODESYS mobile-controller rig (real I/O, CAN, Ethernet-connected HMI); designing a hands-on PLC curriculum around one rule: find the real cause, then fix it.
 - 2022–2026: Ran project-based robotics and coding programs for 60+ students; most stayed for two years or more.  
   
